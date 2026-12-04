@@ -18,5 +18,8 @@ Fix connection issues with TLS 1.2 uploads. Only TLS 1.2 is support - there's no
 * **Fix Link Checker for Inline Links/Anchor**    
 Fixed the link checker so that inline links are also checked properly based on Markdown expansion rules for headers. Previously anchor links all flagged as broken as they were not checked as anchors  and failed link validation.
 
+* **Fix: `[[_TOC]]` and [TOC] handling**  
+We now support either `[[_TOC_]]` or `[TOC]` as embeddable Table of contents place holders. These tags need to be at the beginning of the line by themselves in order to render an auto-Toc in their place.
+
 
 
